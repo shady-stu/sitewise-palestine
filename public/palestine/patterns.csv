@@ -1,0 +1,25 @@
+business,near,within_m,question,places_near,places_with_business,share_near,share_in_equally_busy_places,times,p,q,second_check_p,p_at_150_m,p_at_200_m,p_at_300_m,lowest_times_without_a_city,highest_p_without_a_city,cities,kept
+cafes,mall,250,found,19,18,0.947,0.823,1.15,0.14,0.22,0.61,0.0091,0.094,0.094,1.1,0.3,8,no
+cafes,mall,250,opened,2,1,0.5,0.593,0.84,too few,,,,,,,,1,no
+cafes,university,250,found,26,19,0.731,0.437,1.67,0.0023,0.012,0.033,0.0022,0.0042,0.0011,1.52,0.017,8,yes
+cafes,university,250,opened,7,4,0.571,0.345,1.65,too few,,,,,,,,4,no
+cafes,law,250,found,1756,1613,0.919,0.84,1.09,0.0054,0.022,0.31,0.0023,0.0016,0.0023,1.08,0.018,13,no
+cafes,law,250,opened,163,96,0.589,0.353,1.67,9.4e-05,0.0015,0.36,0.00025,7.8e-05,0.00023,1.53,0.0021,7,no
+restaurants,university,250,found,26,25,0.962,0.622,1.55,0.00073,0.0059,0.00026,0.00047,0.003,0.0039,1.19,0.12,8,yes
+restaurants,university,250,opened,0,0,,,,too few,,,,,,,,0,no
+restaurants,fuel,250,found,94,62,0.66,0.612,1.08,0.19,0.28,0.52,0.1,0.11,0.43,1.04,0.36,11,no
+restaurants,fuel,250,opened,26,10,0.385,0.274,1.4,too few,,,,,,,,4,no
+restaurants,law,250,found,1756,1653,0.941,0.902,1.04,0.052,0.093,0.26,0.011,0.018,0.067,1.04,0.098,15,no
+restaurants,law,250,opened,44,26,0.591,0.418,1.41,0.014,0.043,0.13,0.052,0.0021,0.15,1.18,0.25,5,no
+restaurants,pharmacy,250,found,317,277,0.874,0.834,1.05,0.044,0.088,0.13,0.036,0.016,0.081,1.04,0.083,14,no
+restaurants,pharmacy,250,opened,14,8,0.571,0.367,1.56,too few,,,,,,,,5,no
+clothing,pharmacy,250,found,317,235,0.741,0.694,1.07,0.041,0.088,0.43,0.17,0.2,0.0092,1.05,0.14,12,no
+clothing,pharmacy,250,opened,26,4,0.154,0.165,0.93,too few,,,,,,,,3,no
+clothing,hospital,250,found,93,70,0.753,0.6,1.25,0.025,0.067,0.21,0.25,0.082,0.052,1.16,0.064,10,no
+clothing,hospital,250,opened,18,5,0.278,0.19,1.46,too few,,,,,,,,4,no
+clothing,bank,250,found,216,173,0.801,0.789,1.02,0.38,0.44,0.88,0.78,0.67,0.16,0.98,0.7,10,no
+clothing,bank,250,opened,20,6,0.3,0.177,1.7,too few,,,,,,,,2,no
+shoes,pharmacy,250,found,317,145,0.457,0.454,1.01,0.47,0.5,0.86,0.2,0.31,0.51,0.99,0.6,11,no
+shoes,pharmacy,250,opened,104,10,0.096,0.116,0.83,0.75,0.75,0.92,0.4,0.89,0.66,0.72,0.84,5,no
+gym,bank,250,found,216,88,0.407,0.373,1.09,0.25,0.33,0.34,0.31,0.41,0.12,1.05,0.37,9,no
+gym,bank,250,opened,84,17,0.202,0.174,1.16,0.36,0.44,0.51,0.58,0.69,0.15,1.04,0.5,6,no

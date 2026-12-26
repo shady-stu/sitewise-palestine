@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sitewise-palestine
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false

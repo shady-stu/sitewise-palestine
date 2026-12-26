@@ -1,0 +1,16 @@
+business,street,street_ar,lon,lat,near,score,same_business_within_300m
+cafes,University Street,شارع الجامعة,35.24739,32.22078,university,0.7718,1
+cafes,University Street,شارع الجامعة,35.24653,32.22088,university,0.7318,1
+cafes,Al-Ma'mun Street,شارع المأمون,35.2469,32.21994,university,0.5371,0
+cafes,Al-Ma'ajin,المعاجين,35.23338,32.23994,university,0.3883,3
+cafes,Al-Ma'ajin,المعاجين,35.23279,32.24076,university,0.3883,2
+cafes,Middle Al-Taawun,التعاون الأوسط,35.24743,32.21902,university,0.3883,0
+cafes,Middle Al-Taawun,التعاون الأوسط,35.24622,32.21893,university,0.3883,0
+cafes,Al-Ma'ajin,المعاجين,35.23462,32.23848,university,0.2748,3
+cafes,Middle Al-Taawun,التعاون الأوسط,35.24677,32.21898,university,0.2748,0
+cafes,Al-Junaid Street,شارع الجنيد,35.21798,32.22663,university,0.2631,4
+restaurants,Al-Ma'ajin,المعاجين,35.23338,32.23994,university,0.6389,3
+restaurants,Al-Ma'ajin,المعاجين,35.23279,32.24076,university,0.6389,3
+restaurants,Middle Al-Taawun,التعاون الأوسط,35.24611,32.21892,university,0.6389,3
+restaurants,Al-Junaid Street,شارع الجنيد,35.21798,32.22673,university,0.394,5
+restaurants,Al-Junaid Street,شارع الجنيد,35.21816,32.22735,university,0.394,6
